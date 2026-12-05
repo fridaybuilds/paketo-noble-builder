@@ -4,20 +4,20 @@ description = "Ubuntu 24.04 Noble Numbat base image with buildpacks for Apache H
   image = "docker.io/paketobuildpacks/ubuntu-noble-build:0.0.167"
 
 [[buildpacks]]
-  uri = "docker://docker.io/paketobuildpacks/dotnet-core:4.15.4"
-  version = "4.15.4"
+  uri = "docker://docker.io/paketobuildpacks/dotnet-core:4.15.5"
+  version = "4.15.5"
 
 [[buildpacks]]
   uri = "docker://docker.io/paketobuildpacks/go:4.23.7"
   version = "4.23.7"
 
 [[buildpacks]]
-  uri = "docker://docker.io/paketobuildpacks/java-native-image:14.16.0"
-  version = "14.16.0"
+  uri = "docker://docker.io/paketobuildpacks/java-native-image:14.16.1"
+  version = "14.16.1"
 
 [[buildpacks]]
-  uri = "docker://docker.io/paketobuildpacks/java:22.11.0"
-  version = "22.11.0"
+  uri = "docker://docker.io/paketobuildpacks/java:22.12.0"
+  version = "22.12.0"
 
 [[buildpacks]]
   uri = "docker://docker.io/paketobuildpacks/nodejs:10.18.1"
@@ -40,8 +40,8 @@ description = "Ubuntu 24.04 Noble Numbat base image with buildpacks for Apache H
   version = "3.6.1"
 
 [[buildpacks]]
-  uri = "docker://docker.io/paketobuildpacks/web-servers:4.17.0"
-  version = "4.17.0"
+  uri = "docker://docker.io/paketobuildpacks/web-servers:4.19.0"
+  version = "4.19.0"
 
 [[buildpacks]]
   uri = "docker://docker.io/paketobuildpacks/apt:0.3.0"
@@ -79,7 +79,7 @@ description = "Ubuntu 24.04 Noble Numbat base image with buildpacks for Apache H
 
   [[order.group]]
     id = "paketo-buildpacks/dotnet-core"
-    version = "4.15.4"
+    version = "4.15.5"
 
 [[order]]
 
@@ -128,7 +128,7 @@ description = "Ubuntu 24.04 Noble Numbat base image with buildpacks for Apache H
 
   [[order.group]]
     id = "paketo-buildpacks/web-servers"
-    version = "4.17.0"
+    version = "4.19.0"
 
 [[order]]
 
@@ -139,7 +139,7 @@ description = "Ubuntu 24.04 Noble Numbat base image with buildpacks for Apache H
 
   [[order.group]]
     id = "paketo-buildpacks/java-native-image"
-    version = "14.16.0"
+    version = "14.16.1"
 
 [[order]]
 
@@ -150,7 +150,7 @@ description = "Ubuntu 24.04 Noble Numbat base image with buildpacks for Apache H
 
   [[order.group]]
     id = "paketo-buildpacks/java"
-    version = "22.11.0"
+    version = "22.12.0"
 
 [[order]]
 
