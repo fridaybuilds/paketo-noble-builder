@@ -1,43 +1,43 @@
 description = "Ubuntu 24.04 Noble Numbat base image with buildpacks for Apache HTTPD, Go, Java, Java Native Image, .NET, NGINX, Node.js, PHP, Procfile, Python, and Ruby, for every language version that had a noble build"
 
 [build]
-  image = "docker.io/paketobuildpacks/ubuntu-noble-build:0.0.176"
+  image = "docker.io/paketobuildpacks/ubuntu-noble-build:0.0.177"
 
 [[buildpacks]]
   uri = "docker://docker.io/paketobuildpacks/dotnet-core:5.1.0"
   version = "5.1.0"
 
 [[buildpacks]]
-  uri = "docker://docker.io/paketobuildpacks/go:4.24.1"
-  version = "4.24.1"
+  uri = "docker://docker.io/paketobuildpacks/go:4.25.0"
+  version = "4.25.0"
 
 [[buildpacks]]
-  uri = "docker://docker.io/paketobuildpacks/java-native-image:15.1.0"
-  version = "15.1.0"
+  uri = "docker://docker.io/paketobuildpacks/java-native-image:16.0.0"
+  version = "16.0.0"
 
 [[buildpacks]]
-  uri = "docker://docker.io/paketobuildpacks/java:23.0.0"
-  version = "23.0.0"
+  uri = "docker://docker.io/paketobuildpacks/java:25.0.0"
+  version = "25.0.0"
 
 [[buildpacks]]
-  uri = "docker://docker.io/paketobuildpacks/nodejs:11.0.0"
-  version = "11.0.0"
+  uri = "docker://docker.io/paketobuildpacks/nodejs:11.1.0"
+  version = "11.1.0"
 
 [[buildpacks]]
-  uri = "docker://docker.io/paketobuildpacks/php:3.9.0"
-  version = "3.9.0"
+  uri = "docker://docker.io/paketobuildpacks/php:3.11.0"
+  version = "3.11.0"
 
 [[buildpacks]]
   uri = "docker://docker.io/paketobuildpacks/procfile:5.15.10"
   version = "5.15.10"
 
 [[buildpacks]]
-  uri = "docker://docker.io/paketobuildpacks/python:2.72.0"
-  version = "2.72.0"
+  uri = "docker://docker.io/paketobuildpacks/python:2.73.0"
+  version = "2.73.0"
 
 [[buildpacks]]
-  uri = "docker://docker.io/paketobuildpacks/ruby:3.7.0"
-  version = "3.7.0"
+  uri = "docker://docker.io/paketobuildpacks/ruby:3.7.1"
+  version = "3.7.1"
 
 [[buildpacks]]
   uri = "docker://docker.io/paketobuildpacks/web-servers:4.20.0"
@@ -68,7 +68,7 @@ description = "Ubuntu 24.04 Noble Numbat base image with buildpacks for Apache H
 
   [[order.group]]
     id = "paketo-buildpacks/ruby"
-    version = "3.7.0"
+    version = "3.7.1"
 
 [[order]]
 
@@ -90,7 +90,7 @@ description = "Ubuntu 24.04 Noble Numbat base image with buildpacks for Apache H
 
   [[order.group]]
     id = "paketo-buildpacks/go"
-    version = "4.24.1"
+    version = "4.25.0"
 
 [[order]]
 
@@ -106,7 +106,7 @@ description = "Ubuntu 24.04 Noble Numbat base image with buildpacks for Apache H
 
   [[order.group]]
     id = "paketo-buildpacks/python"
-    version = "2.72.0"
+    version = "2.73.0"
 
 [[order]]
 
@@ -117,7 +117,7 @@ description = "Ubuntu 24.04 Noble Numbat base image with buildpacks for Apache H
 
   [[order.group]]
     id = "paketo-buildpacks/php"
-    version = "3.9.0"
+    version = "3.11.0"
 
 [[order]]
 
@@ -139,7 +139,7 @@ description = "Ubuntu 24.04 Noble Numbat base image with buildpacks for Apache H
 
   [[order.group]]
     id = "paketo-buildpacks/java-native-image"
-    version = "15.1.0"
+    version = "16.0.0"
 
 [[order]]
 
@@ -150,7 +150,7 @@ description = "Ubuntu 24.04 Noble Numbat base image with buildpacks for Apache H
 
   [[order.group]]
     id = "paketo-buildpacks/java"
-    version = "23.0.0"
+    version = "25.0.0"
 
 [[order]]
 
@@ -166,7 +166,7 @@ description = "Ubuntu 24.04 Noble Numbat base image with buildpacks for Apache H
 
   [[order.group]]
     id = "paketo-buildpacks/nodejs"
-    version = "11.0.0"
+    version = "11.1.0"
 
 [[order]]
 
