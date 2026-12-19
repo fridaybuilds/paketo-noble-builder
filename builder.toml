@@ -1,11 +1,11 @@
 description = "Ubuntu 24.04 Noble Numbat base image with buildpacks for Apache HTTPD, Go, Java, Java Native Image, .NET, NGINX, Node.js, PHP, Procfile, Python, and Ruby, for every language version that had a noble build"
 
 [build]
-  image = "docker.io/paketobuildpacks/ubuntu-noble-build:0.0.177"
+  image = "docker.io/paketobuildpacks/ubuntu-noble-build:0.0.178"
 
 [[buildpacks]]
-  uri = "docker://docker.io/paketobuildpacks/dotnet-core:5.1.0"
-  version = "5.1.0"
+  uri = "docker://docker.io/paketobuildpacks/dotnet-core:6.0.0"
+  version = "6.0.0"
 
 [[buildpacks]]
   uri = "docker://docker.io/paketobuildpacks/go:4.25.0"
@@ -20,8 +20,8 @@ description = "Ubuntu 24.04 Noble Numbat base image with buildpacks for Apache H
   version = "25.0.0"
 
 [[buildpacks]]
-  uri = "docker://docker.io/paketobuildpacks/nodejs:11.1.0"
-  version = "11.1.0"
+  uri = "docker://docker.io/paketobuildpacks/nodejs:11.2.0"
+  version = "11.2.0"
 
 [[buildpacks]]
   uri = "docker://docker.io/paketobuildpacks/php:3.11.0"
@@ -40,8 +40,8 @@ description = "Ubuntu 24.04 Noble Numbat base image with buildpacks for Apache H
   version = "3.7.1"
 
 [[buildpacks]]
-  uri = "docker://docker.io/paketobuildpacks/web-servers:4.20.0"
-  version = "4.20.0"
+  uri = "docker://docker.io/paketobuildpacks/web-servers:5.0.0"
+  version = "5.0.0"
 
 [[buildpacks]]
   uri = "docker://docker.io/paketobuildpacks/apt:0.3.0"
@@ -79,7 +79,7 @@ description = "Ubuntu 24.04 Noble Numbat base image with buildpacks for Apache H
 
   [[order.group]]
     id = "paketo-buildpacks/dotnet-core"
-    version = "5.1.0"
+    version = "6.0.0"
 
 [[order]]
 
@@ -128,7 +128,7 @@ description = "Ubuntu 24.04 Noble Numbat base image with buildpacks for Apache H
 
   [[order.group]]
     id = "paketo-buildpacks/web-servers"
-    version = "4.20.0"
+    version = "5.0.0"
 
 [[order]]
 
@@ -166,7 +166,7 @@ description = "Ubuntu 24.04 Noble Numbat base image with buildpacks for Apache H
 
   [[order.group]]
     id = "paketo-buildpacks/nodejs"
-    version = "11.1.0"
+    version = "11.2.0"
 
 [[order]]
 
