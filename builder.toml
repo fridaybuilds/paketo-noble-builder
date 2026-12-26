@@ -4,20 +4,20 @@ description = "Ubuntu 24.04 Noble Numbat base image with buildpacks for Apache H
   image = "docker.io/paketobuildpacks/ubuntu-noble-build:0.0.182"
 
 [[buildpacks]]
-  uri = "docker://docker.io/paketobuildpacks/dotnet-core:6.0.0"
-  version = "6.0.0"
+  uri = "docker://docker.io/paketobuildpacks/dotnet-core:6.1.0"
+  version = "6.1.0"
 
 [[buildpacks]]
   uri = "docker://docker.io/paketobuildpacks/go:4.25.1"
   version = "4.25.1"
 
 [[buildpacks]]
-  uri = "docker://docker.io/paketobuildpacks/java-native-image:16.0.0"
-  version = "16.0.0"
+  uri = "docker://docker.io/paketobuildpacks/java-native-image:16.1.0"
+  version = "16.1.0"
 
 [[buildpacks]]
-  uri = "docker://docker.io/paketobuildpacks/java:25.0.0"
-  version = "25.0.0"
+  uri = "docker://docker.io/paketobuildpacks/java:25.1.0"
+  version = "25.1.0"
 
 [[buildpacks]]
   uri = "docker://docker.io/paketobuildpacks/nodejs:11.2.1"
@@ -40,8 +40,8 @@ description = "Ubuntu 24.04 Noble Numbat base image with buildpacks for Apache H
   version = "4.0.0"
 
 [[buildpacks]]
-  uri = "docker://docker.io/paketobuildpacks/web-servers:5.0.0"
-  version = "5.0.0"
+  uri = "docker://docker.io/paketobuildpacks/web-servers:5.1.0"
+  version = "5.1.0"
 
 [[buildpacks]]
   uri = "docker://docker.io/paketobuildpacks/apt:0.3.0"
@@ -79,7 +79,7 @@ description = "Ubuntu 24.04 Noble Numbat base image with buildpacks for Apache H
 
   [[order.group]]
     id = "paketo-buildpacks/dotnet-core"
-    version = "6.0.0"
+    version = "6.1.0"
 
 [[order]]
 
@@ -128,7 +128,7 @@ description = "Ubuntu 24.04 Noble Numbat base image with buildpacks for Apache H
 
   [[order.group]]
     id = "paketo-buildpacks/web-servers"
-    version = "5.0.0"
+    version = "5.1.0"
 
 [[order]]
 
@@ -139,7 +139,7 @@ description = "Ubuntu 24.04 Noble Numbat base image with buildpacks for Apache H
 
   [[order.group]]
     id = "paketo-buildpacks/java-native-image"
-    version = "16.0.0"
+    version = "16.1.0"
 
 [[order]]
 
@@ -150,7 +150,7 @@ description = "Ubuntu 24.04 Noble Numbat base image with buildpacks for Apache H
 
   [[order.group]]
     id = "paketo-buildpacks/java"
-    version = "25.0.0"
+    version = "25.1.0"
 
 [[order]]
 
