@@ -4,8 +4,8 @@ description = "Ubuntu 24.04 Noble Numbat base image with buildpacks for Apache H
   image = "docker.io/paketobuildpacks/ubuntu-noble-build:0.0.183"
 
 [[buildpacks]]
-  uri = "docker://docker.io/paketobuildpacks/dotnet-core:6.1.0"
-  version = "6.1.0"
+  uri = "docker://docker.io/paketobuildpacks/dotnet-core:6.2.0"
+  version = "6.2.0"
 
 [[buildpacks]]
   uri = "docker://docker.io/paketobuildpacks/go:4.26.0"
@@ -16,8 +16,8 @@ description = "Ubuntu 24.04 Noble Numbat base image with buildpacks for Apache H
   version = "16.1.0"
 
 [[buildpacks]]
-  uri = "docker://docker.io/paketobuildpacks/java:25.1.0"
-  version = "25.1.0"
+  uri = "docker://docker.io/paketobuildpacks/java:25.2.0"
+  version = "25.2.0"
 
 [[buildpacks]]
   uri = "docker://docker.io/paketobuildpacks/nodejs:11.3.0"
@@ -40,8 +40,8 @@ description = "Ubuntu 24.04 Noble Numbat base image with buildpacks for Apache H
   version = "4.0.1"
 
 [[buildpacks]]
-  uri = "docker://docker.io/paketobuildpacks/web-servers:5.1.0"
-  version = "5.1.0"
+  uri = "docker://docker.io/paketobuildpacks/web-servers:5.2.0"
+  version = "5.2.0"
 
 [[buildpacks]]
   uri = "docker://docker.io/paketobuildpacks/apt:0.3.0"
@@ -79,7 +79,7 @@ description = "Ubuntu 24.04 Noble Numbat base image with buildpacks for Apache H
 
   [[order.group]]
     id = "paketo-buildpacks/dotnet-core"
-    version = "6.1.0"
+    version = "6.2.0"
 
 [[order]]
 
@@ -128,7 +128,7 @@ description = "Ubuntu 24.04 Noble Numbat base image with buildpacks for Apache H
 
   [[order.group]]
     id = "paketo-buildpacks/web-servers"
-    version = "5.1.0"
+    version = "5.2.0"
 
 [[order]]
 
@@ -150,7 +150,7 @@ description = "Ubuntu 24.04 Noble Numbat base image with buildpacks for Apache H
 
   [[order.group]]
     id = "paketo-buildpacks/java"
-    version = "25.1.0"
+    version = "25.2.0"
 
 [[order]]
 
